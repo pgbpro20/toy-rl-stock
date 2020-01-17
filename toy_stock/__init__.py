@@ -1,3 +1,4 @@
+import utils.session
 from gym.envs.registration import register
 
 register(
